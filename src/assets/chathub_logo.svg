@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    
+    <mask id="leaf-cutout">
+      
+      <rect width="200" height="200" fill="white" />
+      
+      
+      <path d="M 66 155 
+               C 52 125, 58 82, 88 66 
+               C 108 55, 130 60, 146 68 
+               C 138 92, 128 122, 108 134 
+               C 96 141, 86 141, 78 140 
+               C 76 146, 75 153, 76 160 
+               L 66 155 Z" fill="black" />
+               
+      
+      <path d="M 65 145 L 77 145 L 79 182 L 64 182 Z" fill="black" />
+    </mask>
+  </defs>
+
+  
+  <circle cx="100" cy="100" r="80" fill="#137A11" mask="url(#leaf-cutout)" />
+
+  
+  <path d="M 67 166 
+           C 68 128, 86 95, 118 82 
+           C 95 98, 78 128, 75 166 Z" fill="#137A11" />
+</svg>

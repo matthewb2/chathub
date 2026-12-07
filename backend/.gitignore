@@ -39,3 +39,5 @@ out/
 # Local env secrets
 .env
 .env.*
+postman
+postman/**/*

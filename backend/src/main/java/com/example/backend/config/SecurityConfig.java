@@ -18,7 +18,15 @@ public class SecurityConfig {
                 .csrf(AbstractHttpConfigurer::disable)
                 .cors(Customizer.withDefaults())
                 .authorizeHttpRequests(auth -> auth
-                        .requestMatchers("/ws-chat/**", "/api/**", "/users/**", "/error").permitAll()
+                        .requestMatchers(
+                                "/ws-chat/**",
+                                "/api/**",
+                                "/users/**",
+                                "/v3/api-docs/**",
+                                "/swagger-ui/**",
+                                "/swagger-ui.html",
+                                "/error"
+                        ).permitAll()
                         .anyRequest().permitAll()
                 );
         return http.build();
